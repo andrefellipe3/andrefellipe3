@@ -28,10 +28,14 @@
 
 ## Sobre mim
 
-- Desenvolvedor com foco em **.NET / C# / Blazor**, buscando sempre código limpo, escalável e fácil de manter.
-- Experiência prática com **ASP.NET Core**, **EF Core (migrations)** e construção/consumo de **APIs** (internas e externas).
-- Já atuei com **integrações** (ex.: API Intelbras em rotinas de Controle de Acesso).
+- Desenvolvedor com foco em **.NET / C# / Blazor**, com experiência em construir aplicações bem estruturadas e fáceis de evoluir.
+- Desenvolvimento de **Web APIs REST** com **ASP.NET Core** (ex.: documentação com **Swagger**, consumo via **HttpClient**, serialização com **System.Text.Json**).
+- Construção de interfaces e componentes em **Blazor** (validações, consumo de API e componentes reutilizáveis).
+- Acesso a dados com **Entity Framework Core**: **migrations**, **LINQ**, tracking e melhorias de performance em consultas; bancos **SQL Server** e **PostgreSQL**.
+- Base sólida em C#: **classes/interfaces**, **generics**, **LINQ**, **async/await**, exceções e **manipulação de arquivos**.
+- Boas práticas e arquitetura: **Controller/Service/Repository**, **injeção de dependência (DI)** e organização por camadas (com interesse em **Clean Architecture/DDD**).
 - Graduado em **Ciência da Computação** pela **PUC Minas (2025)**.
+
 
 
 ---
